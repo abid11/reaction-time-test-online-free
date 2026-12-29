@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reaction-time-test-online-free.vercel.app/sitemap.xml
